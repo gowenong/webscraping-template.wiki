@@ -1,4 +1,4 @@
-The scraping template is in scraping_template.py, you will see a method named og_scrape.
+The scraping template is in scraping_template.py, you will see a method named og_scrape. This serves as a streamlined template so you do not have to create separate python scripts for every website you scrape (see the **manual-scrapes** folder for two full separate scrapes on two separate sites and compare to using the template that produces the exact same csv file output in **template_scrapes.py**
 
 The method takes in four necessary parameters, and then a **kwargs parameter for as many elements you would like to scrape on a website.
 
@@ -19,5 +19,6 @@ For a refresher on Python **kwargs visit this link: https://www.programiz.com/py
 
 
 
+Visit template_scrapes.py to view full method calls and more examples of targeted elements on various websites.
 
 **NOTE:** This scraping template does not yet work on sites that implement captchas and IP blocks such as Amazon.com
