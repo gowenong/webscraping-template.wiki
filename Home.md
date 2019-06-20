@@ -33,7 +33,7 @@ We can add as many targeted elements as we want, in the form **variable_name=Str
 
 ![](https://user-images.githubusercontent.com/16705258/59819907-b050ef80-92de-11e9-8894-82cac9294fd2.png)
 
-After you set up all the elements you want to target, call the method as shown above (I wanted to keep track of 6 values for CPU processors.) - `og_scrape(url, csv_name, 'item-container', brand=brand_value, product=product_value, price=price_value, rating=rating_value, num_ratings=num_ratings_value, shipping=shipping_value)`
+After you set up all the elements you want to target, call the method as shown above (I wanted to keep track of 6 values for CPU processors.) - `**og_scrape**(url, csv_name, 'item-container', brand=brand_value, product=product_value, price=price_value, rating=rating_value, num_ratings=num_ratings_value, shipping=shipping_value)`
 
 ![](https://user-images.githubusercontent.com/16705258/59887750-708b1600-9379-11e9-90c8-43c56e756146.png)
 
