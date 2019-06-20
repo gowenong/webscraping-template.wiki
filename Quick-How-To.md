@@ -15,6 +15,8 @@ The steps from here on out require a bit more manual labor. Using a modern brows
 The container tag will default to 'div' (in most well-functioning websites, the container will likely be a div tag) but you can change the tag as you wish (see the coreyms blog example in template_scrapes.py, where I use an 'article' tag). **In the example above, the container_tag was indeed 'div'**.
 
 ### targeting elements with **kwargs (variable_name=String)
+For a refresher on Python **kwargs visit this link: https://www.programiz.com/python-programming/args-and-kwargs
+
 
 
 
