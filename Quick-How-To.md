@@ -19,7 +19,7 @@ For a refresher on Python **kwargs visit this link: https://www.programiz.com/py
 The rest of the arguments are a bit difficult to understand, but for each element you want to scrape, you must provide instructions for the scraper to know which HTML tag to get the value from. BeautifulSoup has a method named "find" that allows you to easily target the element you want from inside of your container. 
 
 
-It is important that we generate a String, or else the csv file will not render. To target the String (in the example above, we want to get the brand name of the CPU) use the method c.find(<tag name>, class_=<class name>) to target any tag within the container. To step into a child of a tag, use dot notation such as .img. Finally, because the title tag in the example above is not a child of the image tag but rather "inside" of it, it is treated like a element of a python dictionary and its value can be evoked as such img['title'].  
+It is important that we generate a String, or else the csv file will not render. To target the String (in the example above, we want to get the brand name of the CPU) use the method c.find(`tag name`, class_=`class name`) to target any tag within the container. To step into a child of a tag, use dot notation such as .img. Finally, because the title tag in the example above is not a child of the image tag but rather "inside" of it, it is treated like a element of a python dictionary and its value can be evoked as such img['title'].  
 
 
 Visit template_scrapes.py to view full method calls and more examples of targeted elements on various websites.
