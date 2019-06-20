@@ -33,6 +33,12 @@ We can add as many targeted elements as we want, in the form **variable_name=Str
 
 ![](https://user-images.githubusercontent.com/16705258/59819907-b050ef80-92de-11e9-8894-82cac9294fd2.png)
 
-Visit template_scrapes.py to view full method calls and more examples of targeted elements on various websites. Your csv file will be output in the same directory you called the method in. I will look further into how to make the template easier to use.
+After you set up all the elements you want to target, call the method as shown above (I wanted to keep track of 6 values for CPU processors.) - `og_scrape(url, csv_name, 'item-container', brand=brand_value, product=product_value, price=price_value, rating=rating_value, num_ratings=num_ratings_value, shipping=shipping_value)`
+
+![](https://user-images.githubusercontent.com/16705258/59887750-708b1600-9379-11e9-90c8-43c56e756146.png)
+
+Your csv file will be output in the same directory you called the method in. It can be opened by any program that is made for tabular data, such as Excel, Numbers, etc. (The above picture shows the file opened in Apple Numbers)
+
+Visit template_scrapes.py to view full method calls and more examples of targeted elements on various websites. I will look further into how to make the template easier to use.
 
 **NOTE:** This scraping template does not yet work on sites that implement captchas and IP blocks such as Amazon.com
