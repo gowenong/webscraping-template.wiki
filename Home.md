@@ -33,6 +33,6 @@ We can add as many targeted elements as we want, in the form **variable_name=Str
 
 ![](https://user-images.githubusercontent.com/16705258/59819907-b050ef80-92de-11e9-8894-82cac9294fd2.png)
 
-Visit template_scrapes.py to view full method calls and more examples of targeted elements on various websites.
+Visit template_scrapes.py to view full method calls and more examples of targeted elements on various websites. Your csv file will be output in the same directory you called the method in.
 
 **NOTE:** This scraping template does not yet work on sites that implement captchas and IP blocks such as Amazon.com
