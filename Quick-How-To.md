@@ -1,6 +1,6 @@
 The scraping template is in scraping_template.py, you will see a method named og_scrape. This serves as a streamlined template so you do not have to create separate python scripts for every website you scrape (see the **manual-scrapes** folder for two full separate scrapes on two separate sites and compare to using the template that produces the exact same csv file output in **template_scrapes.py**
 
-[[https://github.com/gowenong/webscraping-template/tree/master/images-wiki/scraping-template.png|alt=scraping-template]]
+[[https://user-images.githubusercontent.com/16705258/59819774-302a8a00-92de-11e9-98a9-1ee06a2e4aac.png"]]
 
 The method takes in four necessary parameters, and then a **kwargs parameter for as many elements you would like to scrape on a website.
 
