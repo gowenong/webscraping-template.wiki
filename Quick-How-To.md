@@ -3,7 +3,7 @@ The scraping template is in scraping_template.py, you will see a method named og
 The method takes in four necessary parameters, and then a **kwargs parameter for as many elements you would like to scrape on a website.
 
 ### url (String)
-The url parameter is fairly self-explanatory, it is the url of the website you are trying to scrape. **For example, here is a url for CPU processors on Newegg.com: '> https://www.newegg.com/p/pl?N=100007671'**
+The url parameter is fairly self-explanatory, it is the url of the website you are trying to scrape. **For example, here is a url for CPU processors on Newegg.com: 'https://www.newegg.com/p/pl?N=100007671'**
 
 ### file_name (String)
 The file name is the name of the csv file you'd like to output, **for example: 'newegg_cpus.csv'**
